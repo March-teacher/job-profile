@@ -1,0 +1,107 @@
+{
+  "orbit": {
+    "fps": 12,
+    "eye_y": 0.2,
+    "preset": "--mmd",
+    "model_sha256": "700FD2934C06AE8C06FCE0C6C0EFC0B31C8ED102029F92E9D231FB329651737F",
+    "resolution": "640x480",
+    "captured_at": "2026-10-11T09:59:03+08:00",
+    "frames": 72,
+    "note": "Offline CPU renderer frames, not a real-time FPS demonstration",
+    "ssaa": 2,
+    "outputs": [
+      "orbit-luotianyi.mp4",
+      "orbit-luotianyi.webm",
+      "luotianyi-poster.png"
+    ],
+    "model": "F:\\VS代码\\TinyRenderer\\obj\\luotianyi\\luotianyi.obj",
+    "eye_radius": 3.6
+  },
+  "images": [
+    {
+      "output": "head.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\african_head\\african_head.obj",
+        "F:\\VS代码\\TinyRenderer\\obj\\african_head\\african_head_eye_inner.obj",
+        "--floor",
+        "--ssaa",
+        "2",
+        "-w",
+        "960",
+        "-H",
+        "720"
+      ]
+    },
+    {
+      "output": "normal-on.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\african_head\\african_head.obj",
+        "-w",
+        "640",
+        "-H",
+        "480"
+      ]
+    },
+    {
+      "output": "normal-off.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\african_head\\african_head.obj",
+        "--no-normal-map",
+        "-w",
+        "640",
+        "-H",
+        "480"
+      ]
+    },
+    {
+      "output": "flat.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\african_head\\african_head.obj",
+        "-s",
+        "flat",
+        "-w",
+        "640",
+        "-H",
+        "480"
+      ]
+    },
+    {
+      "output": "phong.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\african_head\\african_head.obj",
+        "-s",
+        "phong",
+        "-w",
+        "640",
+        "-H",
+        "480"
+      ]
+    },
+    {
+      "output": "debug-uv.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\diablo3_pose\\diablo3_pose.obj",
+        "-s",
+        "uv",
+        "-w",
+        "640",
+        "-H",
+        "480"
+      ]
+    },
+    {
+      "output": "debug-depth.png",
+      "arguments": [
+        "F:\\VS代码\\TinyRenderer\\obj\\diablo3_pose\\diablo3_pose.obj",
+        "-s",
+        "depth",
+        "-w",
+        "640",
+        "-H",
+        "480"
+      ]
+    }
+  ],
+  "renderer": "F:\\VS代码\\TinyRenderer\\renderer.exe",
+  "captured_at": "2026-10-10T09:39:29+08:00"
+}

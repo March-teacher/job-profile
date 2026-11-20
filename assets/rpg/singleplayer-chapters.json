@@ -1,0 +1,56 @@
+{
+  "edited": "2026-11-19",
+  "duration": 235,
+  "narration": "剪映 / 文本朗读 / 曼波讲故事",
+  "chapters": [
+    {
+      "time": 0,
+      "title": "单机入口与大厅"
+    },
+    {
+      "time": 15,
+      "title": "角色库与本机资料"
+    },
+    {
+      "time": 35,
+      "title": "音量设置与界面"
+    },
+    {
+      "time": 55,
+      "title": "存档与关卡入口"
+    },
+    {
+      "time": 80,
+      "title": "角色移动与相机"
+    },
+    {
+      "time": 110,
+      "title": "状态切换与环境动作"
+    },
+    {
+      "time": 135,
+      "title": "敌人行为与攻击预警"
+    },
+    {
+      "time": 160,
+      "title": "收集与场景机关"
+    },
+    {
+      "time": 180,
+      "title": "攀杆与传送"
+    },
+    {
+      "time": 200,
+      "title": "水面效果"
+    },
+    {
+      "time": 215,
+      "title": "通关与记录"
+    }
+  ],
+  "sources": [
+    "2026-11-18",
+    "2026-10-18"
+  ],
+  "subtitle_timing": "Sentence cues used for Jianying subtitle-to-speech generation"
+}

@@ -1,0 +1,64 @@
+{
+  "edited": "2026-11-19",
+  "duration": 290,
+  "narration": "剪映 / 文本朗读 / 曼波讲故事",
+  "chapters": [
+    {
+      "time": 0,
+      "title": "登录与账号服务"
+    },
+    {
+      "time": 20,
+      "title": "登录后获取远端关卡"
+    },
+    {
+      "time": 45,
+      "title": "角色下载与切换"
+    },
+    {
+      "time": 70,
+      "title": "资源依赖与释放"
+    },
+    {
+      "time": 90,
+      "title": "个人资料与排行榜"
+    },
+    {
+      "time": 110,
+      "title": "好友与私聊测试"
+    },
+    {
+      "time": 135,
+      "title": "聊天请求与账号切换"
+    },
+    {
+      "time": 155,
+      "title": "三端建房与入房"
+    },
+    {
+      "time": 175,
+      "title": "关卡加载与角色同步"
+    },
+    {
+      "time": 205,
+      "title": "敌人、伤害与拾取"
+    },
+    {
+      "time": 230,
+      "title": "个人重试与重生"
+    },
+    {
+      "time": 250,
+      "title": "耗尽次数后观战"
+    },
+    {
+      "time": 275,
+      "title": "返回大厅与测试范围"
+    }
+  ],
+  "sources": [
+    "2026-11-18",
+    "2026-10-22"
+  ],
+  "subtitle_timing": "Sentence cues used for Jianying subtitle-to-speech generation"
+}
