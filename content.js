@@ -61,13 +61,13 @@ window.PORTFOLIO = { projects: [
       {src:"assets/collision/gjk-epa.jpg",title:"切换到 GJK 后端",caption:"2026.11.19 实录帧：Inspector 中切换 GJK，并显示查询得到的接触信息。"}
     ],
     demos:[{
-      id:"technical",title:"碰撞检测技术演示",status:"实机录像 · 04:10",
-      video:{src:"assets/collision/collision-demo.mp4?v=20261119-mambo",poster:"assets/collision/sat-contact.jpg",caption:"功能演示与关键技术 · 中文字幕 / 剪映“曼波讲故事”配音。"},
-      subtitles:"assets/collision/collision-demo.zh-CN.srt",
+      id:"technical",title:"碰撞检测技术演示",status:"实机录像 · 03:58",
+      video:{src:"assets/collision/collision-demo.mp4?v=20261202-study",poster:"assets/collision/sat-contact.jpg",caption:"功能演示与关键技术 · 中文字幕 / 剪映“曼波讲故事”配音。"},
+      subtitles:"assets/collision/collision-demo.zh-CN.srt?v=20261202-study",
       chapters:[
-        {time:0,title:"分离与相交"},{time:20,title:"Mesh 与半边拓扑"},{time:45,title:"SAT 与几何交集"},
-        {time:75,title:"接触点、法线与深度"},{time:100,title:"斜向接触与边轴"},{time:120,title:"SAT 与 GJK 切换"},
-        {time:145,title:"距离查询与 EPA"},{time:180,title:"结果状态与缓存"},{time:210,title:"查询实现与内存管理"},{time:235,title:"项目范围"}
+        {time:0,title:"分离与相交"},{time:14.3,title:"Mesh 与半边拓扑"},{time:39.3,title:"SAT 与几何交集"},
+        {time:69.3,title:"接触点、法线与深度"},{time:94.3,title:"斜向接触与边轴"},{time:114.3,title:"SAT 与 GJK 切换"},
+        {time:139.3,title:"距离查询与 EPA"},{time:174.3,title:"结果状态与缓存"},{time:204.3,title:"查询实现与内存管理"},{time:223,title:"项目范围"}
       ]
     }],
     notes:"几何与 SAT 实现参考：UnityNativeHull。SAT 可裁剪多点流形，GJK/EPA 当前只输出单个代表接触。SAT 的分离轴投影间隔不作为欧氏最近距离。演示范围为闭合凸多面体的窄相查询，不包含宽相、CCD 或刚体求解器，也没有单纯形迭代的实时可视化。IJob.Run 同步执行，录像中的计数和耗时不作为并行加速或性能倍数证明。项目已整理回归用例，本次未重新执行全部测试。视频取自 2026.11.19 两段实录，按功能演示与关键技术剪辑；配音由剪映“曼波讲故事”朗读字幕生成，原始录像未修改。"
