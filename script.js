@@ -89,7 +89,7 @@
     const layout = node("div","project-layout"), content = node("div","project-content"), media = node("div","project-media"), status = node("div","repo-row"), features = node("ul","features");
     content.append(node("p","project-overview",project.overview)); status.append(icon(project.repositoryStatus === "公开仓库" ? "github" : "lock-keyhole"),node("span","",project.repositoryStatus)); content.append(status);
     if (project.repository) { const link = node("a","repo-link",project.repository); link.href = project.repository; link.target = "_blank"; link.rel = "noopener noreferrer"; content.append(link); }
-    else content.append(node("p","repo-pending","仓库链接尚未确认"));
+    else if (project.showRepositoryPlaceholder !== false) content.append(node("p","repo-pending","仓库链接尚未确认"));
     project.features.forEach(feature => { const li = node("li"); li.append(node("strong","",feature[0]),node("span","",feature[1])); features.append(li); }); content.append(features);
     media.append(gallery(project.gallery,project.name));
     if (!project.demos) {

@@ -48,7 +48,7 @@ window.PORTFOLIO = { projects: [
     id:"collision", number:"02", name:"SAT_GJK_Collision", subtitle:"三维凸体碰撞检测 · 算法学习实践", date:"2026.03 - 2026.06",
     stack:["Unity","C#","SAT / GJK / EPA","Burst","UnityNativeHull"],
     overview:"为了弄清两个凸体从分离到接触时该算什么，我在同一个 Unity 项目中实现了 SAT 和 GJK/EPA 两条查询路径。保持两个物体的姿态不变，切换算法，就能对照 SAT 给出的接触点与 GJK/EPA 求出的最近点或穿透深度。",
-    repository:"https://github.com/March-teacher/unity-sat-gjk-collision-demo", repositoryStatus:"本地已配置远程 · 访问权限待确认",
+    repository:null, repositoryStatus:"源码未公开，页面提供演示与技术说明", showRepositoryPlaceholder:false,
     features:[
       ["半边拓扑与 SAT","以顶点、面与半边结构组织凸网格，使用面法线和边叉积构造分离轴；Minkowski 面筛选减少边对测试，面裁剪与边接触生成接触流形。"],
       ["Distance GJK 与 EPA","两个凸体分离时，GJK 通过支撑映射和单纯形缩减求最近距离，再用重心权重还原各自的最近点；重叠时由 EPA 求穿透深度和法线，用一对见证点表示接触。"],
