@@ -77,6 +77,7 @@ window.PORTFOLIO = { projects: [
     stack:["C++20","CMake","CPU Rasterization","Blinn-Phong","Shadow Mapping"],
     overview:"从模型加载到像素输出构建 CPU 渲染流程，通过不同着色模式、法线贴图与调试视图验证渲染中间数据。渲染过程不调用 OpenGL、DirectX 或 Vulkan。",
     repository:"https://github.com/March-teacher/TinyRenderer", repositoryStatus:"公开仓库",
+    viewer:{href:"https://github.com/March-teacher/TinyRenderer/blob/feature/viewer-controls/docs/demo.md#窗口演示",label:"Windows 交互预览",validation:"仅移动主相机、几何、光向和阴影图尺寸不变时，复用光源深度图；测试对比缓存复用与重新渲染的 RGB 和深度输出。"},
     features:[
       ["完整基础光栅化流程","MVP 变换、近平面裁剪、Z-buffer、透视校正插值与背面剔除；支持 OBJ / MTL、多材质、多模型场景。"],
       ["可切换的着色与材质","抽象 vertex / fragment 接口，实现 Flat、Gouraud、Phong；结合 Blinn-Phong、切线空间法线贴图、双线性采样与线性空间光照。"],
